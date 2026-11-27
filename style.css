@@ -41,3 +41,14 @@ h3 {
   font-size: 14px;
   font-weight: 600;
 }
+a {
+  text-decoration: none;
+}
+.site-header {
+  padding: 20px 40 px;
+  background-color: #20232e;
+}
+menu a {
+  color: #f1f2f6;
+  margin-right: 24px;
+}
