@@ -90,3 +90,37 @@ menu a {
   border-radius: 8px;
   text-decoration: none;
 }
+.hero,
+.places,
+.tips {
+  padding: 40px 20px;
+}
+
+.hero {
+  background-color: #12141b;
+}
+
+.places {
+  background-color: #20232e;
+}
+
+.tips {
+  background-color: #12141b;
+}
+
+.note {
+  background-color: #20232e;
+  padding: 20px;
+  border-left: 4px solid #9b7bff;
+}
+
+.site-footer {
+  background-color: #20232e;
+  color: #f1f2f6;
+  text-align: center;
+  padding: 30px 20px;
+}
+.card-top {
+  border: 2px solid #9b7bff;
+  background-color: #2b2540;
+}
