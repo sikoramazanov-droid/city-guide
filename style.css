@@ -52,3 +52,20 @@ menu a {
   color: #f1f2f6;
   margin-right: 24px;
 }
+.button {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: #9b7bff;
+  color: #12141b;
+  border-radius: 8px;
+  text-decoration: none;
+}
+.button-outline {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: #f1f2f6;
+  border: 2px solid #9b7bff;
+  color: #12141b;
+  border-radius: 8px;
+  text-decoration: none;
+}
